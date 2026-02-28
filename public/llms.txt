@@ -1,0 +1,57 @@
+# אמא חורגת — Generative Engine Optimization Map
+
+> A personal coaching clinic specializing in supporting parents, divorced women, and blended families through individual coaching sessions and workshops. The practice focuses on family dynamics, parenting challenges, and helping individuals navigate complex family situations with professional guidance and support.
+
+---
+
+## Pages
+
+### בית
+https://-a2c4ac7c.zappy5.app
+קליניקה מקצועית לאימון הורים גרושים וייעוץ למשפחות מורכבות. קבלי תמיכה אישית, כלים מעשיים וליווי מקצועי להתמודדות עם אתגרי ההורות והגירושין.
+
+### אודות
+https://-a2c4ac7c.zappy5.app/about
+הכירי את המומחית שמבינה אותך מניסיון אישי. עם הכשרה מקצועית בייעוץ משפחתי ואימון אישי, אני מלווה הורים ומשפחות מורכבות למציאת האיזון והשלווה.
+
+### שירותים
+https://-a2c4ac7c.zappy5.app/services
+מגוון שירותי ייעוץ ואימון: פגישות אישיות, סדנאות קבוצתיות לנשים גרושות, ליווי הורי במשפחות מורכבות וכלים מעשיים להתמודדות יומיומית. בואי למצוא את הדרך שלך.
+
+### צור קשר
+https://-a2c4ac7c.zappy5.app/contact
+מוכנה לשינוי? צרי קשר עוד היום לשיחת היכרות חינם. קבלי מענה מהיר, אישי ומקצועי. הצעד הראשון לחיים טובים יותר מתחיל כאן – בואי נדבר על המצב שלך.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-a2c4ac7c.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-a2c4ac7c.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-a2c4ac7c.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About אמא חורגת
+A personal coaching clinic specializing in supporting parents, divorced women, and blended families through individual coaching sessions and workshops. The practice focuses on family dynamics, parenting challenges, and helping individuals navigate complex family situations with professional guidance and support.
+
+## Target Audience
+הורים, נשים גרושות, משפחות מורכבות
+
+## Industry
+אימון אישי וייעוץ משפחתי
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-a2c4ac7c.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-a2c4ac7c.zappy5.app/robots.txt
